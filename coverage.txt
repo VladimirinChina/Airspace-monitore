@@ -1,0 +1,31 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.11, pytest-9.0.3, pluggy-1.6.0
+rootdir: /Users/vladimir/PycharmProjects/airspace-monitor
+configfile: pyproject.toml
+plugins: cov-7.1.0
+collected 10 items
+
+tests/test_api.py ..                                                     [ 20%]
+tests/test_filters.py .....                                              [ 70%]
+tests/test_models.py ..                                                  [ 90%]
+tests/test_storage.py .                                                  [100%]
+
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.13.11-final-0 _______________
+
+Name                          Stmts   Miss  Cover
+-------------------------------------------------
+src/api/__init__.py               0      0   100%
+src/api/base_api.py               8      2    75%
+src/api/opensky_api.py           24      5    79%
+src/models/__init__.py            0      0   100%
+src/models/aeroplane.py          17      4    76%
+src/storage/__init__.py           0      0   100%
+src/storage/base_storage.py       9      2    78%
+src/storage/json_saver.py        25      2    92%
+src/utils/__init__.py             0      0   100%
+src/utils/exceptions.py           2      0   100%
+src/utils/filters.py             30      6    80%
+-------------------------------------------------
+TOTAL                           115     21    82%
+============================== 10 passed in 0.73s ==============================

@@ -40,9 +40,6 @@ pytest-cov = "^7.0.0"
 types-requests = "^2.32.4.20260107"
 pandas-stubs = "^3.0.0.260204"
 
-[build-system]
-requires = ["poetry-core>=2.0.0,<3.0.0"]
-build-backend = "poetry.core.masonry.api"
 
 [tool.black]
 line_length = 119
@@ -58,10 +55,15 @@ exclude = '''
 line_length = 119
 
 [tool.mypy]
-mypy_path = "src"
+python_version = "3.13"
+# mypy_path = "src"
 disallow_untyped_defs = true
 warn_return_any = true
-exclude = '.venv'
+exclude = ['tests', '.venv', 'venv']
+explicit_package_bases = true
+namespace_packages = true
+check_untyped_defs = true
+ignore_missing_imports = true
 
 [tool.flake8]
 max-line-length = 119
